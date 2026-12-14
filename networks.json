@@ -1,0 +1,20 @@
+{
+  "project": "Whale Watch",
+  "website": "https://stxwhales.com",
+  "readOnly": true,
+  "ownContracts": [],
+  "networks": [
+    {
+      "name": "BNB Smart Chain Mainnet",
+      "chainId": 56,
+      "access": "read-only JSON-RPC"
+    }
+  ],
+  "thirdPartyContractsRead": [
+    {
+      "name": "Stoxes.fun Portal",
+      "chainId": 56,
+      "address": "0x7e22b0f25712ca3a7993bf137aa9b506ff40410b"
+    }
+  ]
+}
